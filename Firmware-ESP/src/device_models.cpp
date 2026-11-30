@@ -44,6 +44,8 @@ static const model_info_t modelTable[] = {
 	{ MODEL_W2SVP630,           "W2-SVP-630"        },
 	{ MODEL_FP2620W2,           "FP2620W2"          },
 	{ MODEL_FP2620W2R,          "FP2620W2-R"        },
+	{ MODEL_HT630N,             "HT-630N"           },
+	{ MODEL_ST630DEN,           "ST-630-DEN"        },
 	{ MODEL_ALARM_CONTROL_UNIT, "WTSL-F-1EU"        },
 };
 

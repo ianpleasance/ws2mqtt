@@ -154,3 +154,5 @@
 - **Docked and battery are now tracked separately.** Marking one no longer claims the other. A device marked battery OK still shows Docked as "None reported" (and the other way round), and Home Assistant only gets the values that are known. Stored in the existing database columns (the value 2 means not known), so there is no schema change and existing data is read as before. Because the state is shared, a device that has only been marked still shows Faults as "None".
 - **Mark all docked no longer overrides a device that has reported it is not docked.** Such devices are left as they are and the page says how many were skipped.
 
+### Unreleased
+- **Model names for the P-Line detectors.** The ST-630-DEN smoke detector (model ID `0x0E3E`) and the HT-630N heat detector (model ID `0x0E35`) are now shown by name instead of `Unknown 0x0E3E` / `Unknown 0x0E35`. Display name only: device type detection, events and diagnostics were already working. Home Assistant unique IDs are unchanged.

@@ -21,6 +21,8 @@ const uint16_t MODEL_ST630DE   = 0x047C;
 const uint16_t MODEL_W2SVP630  = 0x04C3;
 const uint16_t MODEL_FP2620W2  = 0x08ED;
 const uint16_t MODEL_FP2620W2R = 0x0E34;
+const uint16_t MODEL_HT630N    = 0x0E35; // HT-630-EU P-Line (HT-630N), heat
+const uint16_t MODEL_ST630DEN  = 0x0E3E; // ST-630-DE P-Line (ST-630-DEN), smoke
 const uint16_t MODEL_ALARM_CONTROL_UNIT = 0x0445;
 
 const uint8_t SPI_RX_REQUEST_WELCOME = 0x41;

@@ -45,6 +45,8 @@ Tested:
 
 - ST-630-DE(P) Smoke detector
 - HT-630-EUT Heat detector
+- ST-630-DEN Smoke detector (ST-630-DE P-Line, model ID `0x0E3E`)
+- HT-630N Heat detector (HT-630-EU P-Line, model ID `0x0E35`, identification and diagnostics only)
 
 Not tested, but should be working:
 
