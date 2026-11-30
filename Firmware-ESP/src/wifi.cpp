@@ -16,6 +16,11 @@ void setupWifi() {
 	WiFi.setHostname(host);
 	WiFi.mode(WIFI_STA);
 	WiFi.setAutoReconnect(true);
+	// Scan all channels and join the strongest AP for this SSID. The default fast
+	// scan joins the first matching AP found from channel 1 upwards, which with
+	// several APs is often not the closest one.
+	WiFi.setScanMethod(WIFI_ALL_CHANNEL_SCAN);
+	WiFi.setSortMethod(WIFI_CONNECT_AP_BY_SIGNAL);
 	WiFi.begin(WIFI_SSID, WIFI_PSK);
 
 	while (WiFi.status() != WL_CONNECTED) {

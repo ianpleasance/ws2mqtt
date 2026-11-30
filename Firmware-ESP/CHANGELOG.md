@@ -154,3 +154,5 @@
 - **Docked and battery are now tracked separately.** Marking one no longer claims the other. A device marked battery OK still shows Docked as "None reported" (and the other way round), and Home Assistant only gets the values that are known. Stored in the existing database columns (the value 2 means not known), so there is no schema change and existing data is read as before. Because the state is shared, a device that has only been marked still shows Faults as "None".
 - **Mark all docked no longer overrides a device that has reported it is not docked.** Such devices are left as they are and the page says how many were skipped.
 
+### Unreleased
+- **Join the strongest access point.** The gateway now scans all Wi-Fi channels and connects to the access point with the strongest signal for the configured SSID. Before, it used the ESP32 default fast scan, which joins the first matching access point found from channel 1 upwards. With several access points this was often not the closest one, and if that access point refused the client, the gateway did not try another one.
